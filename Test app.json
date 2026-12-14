@@ -11,7 +11,7 @@
     "subtitle": "A better experience starts here",
     "message": "Thank you for choosing our application. Enjoy the latest features and an improved experience.",
     "badgeText": "WELCOME",
-    "imageUrl": "",
+    "imageUrl": "https://i.ibb.co.com/67qTJt2z/IMG-20261028-122554-459.jpg",
     "buttonText": "Continue"
   },
 
@@ -25,7 +25,7 @@
     "releaseNotes": "• Performance improvements\n• Bug fixes\n• Improved stability\n• New enhancements",
     "updateUrl": "https://YOUR-UPDATE-LINK",
     "updateButton": "Update Now",
-    "laterButton": "Later"
+    "laterButton": ""
   },
 
   "theme": {
