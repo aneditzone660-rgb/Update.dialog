@@ -1,42 +1,13 @@
-
 {
-  "enabled": true,
-  "configVersion": 1,
-  "targetActivity": "com.venter.shellapp.SplashActivity",
-
-  "welcome": {
-    "enabled": true,
-    "showOnce": true,
-    "title": "Welcome to Our App",
-    "subtitle": "A better experience starts here",
-    "message": "Thank you for choosing our application. Enjoy the latest features and an improved experience.",
-    "badgeText": "WELCOME",
-    "imageUrl": "https://i.ibb.co.com/67qTJt2z/IMG-20261028-122554-459.jpg",
-    "buttonText": "Continue"
-  },
-
-  "update": {
-    "enabled": true,
-    "latestVersion": "1.1.0",
-    "minimumVersion": "1.0.0",
-    "forceUpdate": false,
-    "title": "Update Available",
-    "message": "A new version is available with improvements and new features. Update now for the best experience.",
-    "releaseNotes": "• Performance improvements\n• Bug fixes\n• Improved stability\n• New enhancements",
-    "updateUrl": "https://YOUR-UPDATE-LINK",
-    "updateButton": "Update Now",
-    "laterButton": ""
-  },
-
-  "theme": {
-    "style": "luxury",
-    "background": "#15111F",
-    "surface": "#1E1830",
-    "primary": "#8B5CF6",
-    "secondary": "#38BDF8",
-    "text": "#FFFFFF",
-    "mutedText": "#B8B2CC",
-    "cornerRadiusDp": 22,
-    "animationDurationMs": 260
-  }
+  "packageName": "com.ansports.tv",
+  "enabled": false,
+  "latestVersionCode": 215,
+  "latestVersionName": "2.1.6",
+  "updateUrl": "https://example.com/app.apk",
+  "title": "Update Required",
+  "message": "Please update to the latest version to continue.",
+  "whatsNew": [
+    "Improved performance",
+    "Bug fixes"
+  ]
 }
