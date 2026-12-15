@@ -1,6 +1,6 @@
 {
   "packageName": "com.ansports.tv",
-  "enabled": false,
+  "enabled": true,
   "latestVersionCode": 215,
   "latestVersionName": "2.1.6",
   "updateUrl": "https://example.com/app.apk",
