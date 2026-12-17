@@ -1,8 +1,8 @@
 {
-  "packageName": "com.ansports.tv",
+  "packageName": "com.pronix.tv",
   "enabled": true,
-  "latestVersionCode": 216,
-  "latestVersionName": "2.2.6",
+  "latestVersionCode": 2043,
+  "latestVersionName": "2.3.0",
   "updateUrl": "https://example.com/app.apk",
   "title": "Update Required",
   "message": "Please update to the latest version to continue.",
